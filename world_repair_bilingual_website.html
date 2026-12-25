@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Israel’s National Contribution to Repairing the World</title>
+<style>
+:root{--navy:#082d63;--blue:#0755b8;--pale:#edf5ff;--green:#187b35;--gold:#f4cf38}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:#102b50;background:#f4f8ff}
+header{background:#fff;padding:18px clamp(16px,4vw,55px);display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:14px;color:var(--navy);font-weight:800}.mark{width:62px;height:62px;border:3px solid var(--blue);border-radius:50%;display:grid;place-items:center;font-size:34px;color:var(--blue)}
+.brand small{display:block;font-size:12px;margin-top:5px;font-weight:600}
+.controls{display:flex;align-items:center;gap:10px}select,.btn{border:1px solid #b6cce9;border-radius:9px;padding:11px 15px;background:white;color:var(--navy);font-weight:700}
+.btn{background:var(--blue);color:white;border:0;cursor:pointer}.btn:hover{filter:brightness(.92)}
+nav{background:var(--navy);display:flex;justify-content:center;gap:0;flex-wrap:wrap}nav a{color:white;text-decoration:none;padding:15px 18px;font-weight:700;border-right:1px solid #ffffff40}
+.hero{min-height:350px;padding:55px clamp(20px,6vw,85px);display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:25px;color:white;background:linear-gradient(110deg,#0755b8,#082d63)}
+.earth{font-size:clamp(100px,18vw,190px);text-align:center;filter:drop-shadow(0 12px 20px #001c48)}
+.hero h1{font-size:clamp(30px,4vw,52px);line-height:1.12;margin:0 0 16px}.hero h1 span{color:var(--gold)}.hero p{font-size:19px;line-height:1.5}
+.pillars{display:grid;grid-template-columns:repeat(7,1fr);gap:9px;padding:18px}
+.pillar{background:white;border:1px solid #c9ddfa;border-radius:12px;padding:16px 8px;text-align:center;font-weight:700;color:var(--navy)}
+.content{display:grid;grid-template-columns:1fr 1.05fr 1fr;gap:18px;padding:10px 18px 28px}
+.card{background:white;border:1px solid #c9ddfa;border-radius:15px;overflow:hidden;box-shadow:0 5px 18px #12345a12}
+.card h2{margin:0;background:var(--navy);color:white;padding:15px;font-size:21px}.card p{padding:0 18px;line-height:1.55}
+.donate h2{background:var(--green)}.amounts{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;padding:16px}
+.amount{padding:13px 5px;border:1px solid #a9c8f3;border-radius:9px;background:#f5f9ff;color:var(--navy);font-size:20px;font-weight:800;cursor:pointer}
+.amount.active{background:#dceaff;border:2px solid var(--blue)}
+.custom{margin:0 16px 14px;width:calc(100% - 32px);padding:12px;border:1px solid #b6cce9;border-radius:8px;font-size:16px}
+.donate .btn{display:block;margin:0 16px 15px;width:calc(100% - 32px);background:var(--green);font-size:17px}
+.note{font-size:12px;color:#5b6c80;text-align:center;padding:0 15px 18px}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;padding:15px}.stat{background:var(--pale);border-radius:10px;text-align:center;padding:15px}.stat b{display:block;font-size:24px;color:var(--blue)}
+footer{background:#062654;color:white;padding:24px;text-align:center}
+[dir=rtl] body{text-align:right}[dir=rtl] nav{direction:rtl}
+@media(max-width:850px){.pillars{grid-template-columns:repeat(2,1fr)}.content{grid-template-columns:1fr}.hero{grid-template-columns:1fr;text-align:center}.earth{order:0}.hero-copy{order:1}}
+</style>
+</head>
+<body>
+<header>
+ <div class="brand"><div class="mark">✡</div><div><div>Israel’s National Contribution<br>to Repairing the World</div><small id="brandSub">Together for a better, more hopeful world</small></div></div>
+ <div class="controls"><select id="language" aria-label="Language"><option value="en">English</option><option value="he">עברית</option></select><button class="btn" onclick="document.getElementById('giving').scrollIntoView({behavior:'smooth'})" id="topDonate">Donate Now ♥</button></div>
+</header>
+<nav><a href="#home" id="nHome">Home</a><a href="#about" id="nAbout">About Us</a><a href="#mission" id="nMission">Our Mission</a><a href="#programs" id="nPrograms">Our Projects</a><a href="#transparency" id="nTransparency">Transparency</a><a href="#contact" id="nContact">Contact</a></nav>
+<section class="hero" id="home"><div class="earth" aria-hidden="true">🌍</div><div class="hero-copy"><h1 id="heroTitle">Together, we can <span>repair the world</span></h1><p id="heroText">A humanitarian initiative supporting people, communities, education and sustainable development.</p><button class="btn" onclick="document.getElementById('giving').scrollIntoView({behavior:'smooth'})" id="heroButton">Support the mission</button></div></section>
+<section class="pillars" id="programs"><div class="pillar" id="p1">🍞 Fighting Hunger</div><div class="pillar" id="p2">📚 Education</div><div class="pillar" id="p3">💧 Clean Water</div><div class="pillar" id="p4">🏠 Rebuilding</div><div class="pillar" id="p5">✚ Healthcare</div><div class="pillar" id="p6">🌱 Youth</div><div class="pillar" id="p7">🌐 Global Relief</div></section>
+<section class="content">
+ <article class="card" id="about"><h2 id="aboutTitle">About the Organization</h2><p id="aboutText">An independent humanitarian initiative intended to support vulnerable communities through relief, education and sustainable development. Its legal status and operating permissions must be completed before fundraising begins.</p></article>
+ <article class="card donate" id="giving"><h2 id="givingTitle">Support Our Mission</h2><p id="choose" style="text-align:center;font-weight:700">Choose a contribution amount</p><div class="amounts"><button class="amount" data-value="1">$1</button><button class="amount" data-value="5">$5</button><button class="amount" data-value="10">$10</button><button class="amount" data-value="100">$100</button><button class="amount" data-value="1000">$1,000</button><button class="amount" data-value="custom" id="customLabel">Other</button></div><input class="custom" id="customAmount" type="number" min="1" step="1" placeholder="Enter another amount (USD)"><button class="btn" id="giveButton">Continue</button><div class="note" id="paymentNote">Online payments are not enabled. Registration, banking and payment-provider approval are required first.</div></article>
+ <article class="card" id="transparency"><h2 id="transTitle">Transparency & Accountability</h2><p id="transText">We aim to publish verified project updates, donation totals, spending reports and independent financial reviews. No impact figures are claimed until independently documented.</p><div class="stats"><div class="stat"><b>Open</b><span id="s1">Financial reporting</span></div><div class="stat"><b>Clear</b><span id="s2">Project updates</span></div></div></article>
+</section>
+<footer id="contact"><b>Israel’s National Contribution to Repairing the World</b><p id="footerText">Humanity knows no borders · Contact details will be published after the organization is established.</p></footer>
+<script>
+const translations={
+en:{sub:"Together for a better, more hopeful world",top:"Donate Now ♥",home:"Home",about:"About Us",mission:"Our Mission",programs:"Our Projects",trans:"Transparency",contact:"Contact",hero:"Together, we can <span>repair the world</span>",heroText:"A humanitarian initiative supporting people, communities, education and sustainable development.",heroButton:"Support the mission",p:["🍞 Fighting Hunger","📚 Education","💧 Clean Water","🏠 Rebuilding","✚ Healthcare","🌱 Youth","🌐 Global Relief"],aboutTitle:"About the Organization",aboutText:"An independent humanitarian initiative intended to support vulnerable communities through relief, education and sustainable development. Its legal status and operating permissions must be completed before fundraising begins.",giving:"Support Our Mission",choose:"Choose a contribution amount",other:"Other",continue:"Continue",payment:"Online payments are not enabled. Registration, banking and payment-provider approval are required first.",transTitle:"Transparency & Accountability",transText:"We aim to publish verified project updates, donation totals, spending reports and independent financial reviews. No impact figures are claimed until independently documented.",s1:"Financial reporting",s2:"Project updates",footer:"Humanity knows no borders · Contact details will be published after the organization is established."},
+he:{sub:"יחד לעולם טוב ומלא תקווה יותר",top:"תרמו עכשיו ♥",home:"דף הבית",about:"אודותינו",mission:"המשימה שלנו",programs:"הפרויקטים שלנו",trans:"שקיפות",contact:"יצירת קשר",hero:"ביחד נוכל <span>לתקן את העולם</span>",heroText:"יוזמה הומניטרית התומכת באנשים, בקהילות, בחינוך ובפיתוח בר-קיימא.",heroButton:"תמכו במשימה",p:["🍞 מאבק ברעב","📚 חינוך","💧 מים נקיים","🏠 שיקום קהילות","✚ שירותי בריאות","🌱 העצמת צעירים","🌐 סיוע עולמי"],aboutTitle:"על הארגון",aboutText:"יוזמה הומניטרית עצמאית שנועדה לתמוך בקהילות פגיעות באמצעות סיוע, חינוך ופיתוח בר-קיימא. יש להשלים את המעמד המשפטי ואת האישורים הנדרשים לפני תחילת גיוס התרומות.",giving:"תמכו במשימה שלנו",choose:"בחרו סכום תרומה",other:"סכום אחר",continue:"המשך",payment:"תשלומים מקוונים אינם פעילים. תחילה נדרשים רישום, חשבון בנק ואישור ספק תשלומים.",transTitle:"שקיפות ואחריות",transText:"אנו שואפים לפרסם עדכוני פרויקטים מאומתים, סכומי תרומות, דוחות הוצאות וביקורות פיננסיות עצמאיות. לא יוצגו נתוני השפעה לפני אימותם.",s1:"דיווח כספי",s2:"עדכוני פרויקטים",footer:"האנושות אינה יודעת גבולות · פרטי קשר יפורסמו לאחר הקמת הארגון."}
+};
+function setLang(lang){let t=translations[lang],he=lang==="he";document.documentElement.lang=lang;document.documentElement.dir=he?"rtl":"ltr";
+const ids={brandSub:"sub",topDonate:"top",nHome:"home",nAbout:"about",nMission:"mission",nPrograms:"programs",nTransparency:"trans",nContact:"contact",heroTitle:"hero",heroText:"heroText",heroButton:"heroButton",aboutTitle:"aboutTitle",aboutText:"aboutText",givingTitle:"giving",choose:"choose",customLabel:"other",giveButton:"continue",paymentNote:"payment",transTitle:"transTitle",transText:"transText",s1:"s1",s2:"s2",footerText:"footer"};
+for(const [id,key] of Object.entries(ids)){let el=document.getElementById(id);if(el){if(id==="heroTitle")el.innerHTML=t[key];else el.textContent=t[key];}}
+t.p.forEach((v,i)=>document.getElementById("p"+(i+1)).textContent=v);
+}
+document.getElementById("language").addEventListener("change",e=>setLang(e.target.value));
+document.querySelectorAll(".amount").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll(".amount").forEach(x=>x.classList.remove("active"));b.classList.add("active");document.getElementById("customAmount").value=b.dataset.value==="custom"?"":b.dataset.value;}));
+document.getElementById("giveButton").addEventListener("click",()=>alert(document.getElementById("language").value==="he"?"מערכת התשלומים תופעל לאחר רישום ואישור חוקיים.":"Payments will be enabled after legal registration and provider approval."));
+</script>
+</body></html>
